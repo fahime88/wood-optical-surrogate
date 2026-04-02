@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/1199347498.svg)](https://doi.org/10.5281/zenodo.19388646)
 # Physics-Guided Monte Carlo Surrogate for Optical Property Inference
 
 > **"Physics-Guided Monte Carlo Surrogate Modeling for Optical Properties Inference and Spectral Prediction from Limited Experimental Data"** 
